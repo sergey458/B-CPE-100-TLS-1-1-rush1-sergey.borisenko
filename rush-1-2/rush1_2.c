@@ -5,20 +5,12 @@
 ** File description:
 ** rush1.c
 */
-
-void my_putchar(char c)
-{
-    write(1, &c, 1);
-}
-
 void rush(int x, int y)
 {  
     int i;
     int j;
     char print;
 
-    print = ("%c", 10);
-    my_putchar(print);
         if (x != 1 && y != 1) {
             for (j = 0; j < y; j++) {
                 for (i = 0; i < x; i++) {
@@ -86,10 +78,4 @@ void rush(int x, int y)
             print = ("%c", 42);
             my_putchar(print);
         }
-}
-            
-int main()
-{
-    rush(1, 1);
-    return (0);
 }

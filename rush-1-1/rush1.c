@@ -10,8 +10,6 @@ void rush(int x, int y)
     int j;
     char print;
 
-    print = ("%c", 10);
-    my_putchar(print);
     for (j = 0; j < y; j++) {
         for (i = 0; i < x; i++) {
 
